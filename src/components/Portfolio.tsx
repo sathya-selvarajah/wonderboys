@@ -42,33 +42,28 @@ const Portfolio = () => {
             </h3>
           </div>
           
-          <div className="space-y-32">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
             {projects.map((project, index) => (
               <div key={index} className="group">
                 <div className="relative overflow-hidden">
-                  <img 
-                    src={project.image} 
+                  <img
+                    src={project.image}
                     alt={project.title}
-                    className="w-full h-[70vh] object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-secondary/0 group-hover:bg-secondary/20 transition-opacity duration-500" />
                 </div>
-                
-                <div className="mt-8 grid md:grid-cols-3 gap-8">
-                  <div>
-                    <h4 className="text-2xl font-light text-architectural mb-2">
-                      {project.title}
-                    </h4>
-                    <p className="text-minimal text-primary">
-                      {project.location}
-                    </p>
-                  </div>
-                  
-                  <div className="md:col-span-2">
-                    <p className="text-muted-foreground leading-relaxed">
-                      {project.description}
-                    </p>
-                  </div>
+
+                <div className="mt-6">
+                  <h4 className="text-2xl font-light text-architectural mb-2">
+                    {project.title}
+                  </h4>
+                  <p className="text-minimal text-primary mb-4">
+                    {project.location}
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {project.description}
+                  </p>
                 </div>
               </div>
             ))}
