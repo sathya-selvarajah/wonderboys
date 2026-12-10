@@ -18,8 +18,8 @@ const Navigation = () => {
           <a href="/work" className="text-minimal normal-case text-muted-foreground hover:text-primary transition-colors duration-300">
             ôur work
           </a>
-          <a href="/services" className="text-minimal text-muted-foreground hover:text-primary transition-colors duration-300">
-            SERVICES
+          <a href="/services" className="text-minimal normal-case text-muted-foreground hover:text-primary transition-colors duration-300">
+            sêrvices
           </a>
           <a href="/about" className="text-minimal text-muted-foreground hover:text-primary transition-colors duration-300">
             ABOUT
@@ -53,8 +53,8 @@ const Navigation = () => {
             <a href="/work" className="block text-minimal normal-case text-muted-foreground hover:text-primary transition-colors duration-300">
               ôur work
             </a>
-            <a href="/services" className="block text-minimal text-muted-foreground hover:text-primary transition-colors duration-300">
-              SERVICES
+            <a href="/services" className="block text-minimal normal-case text-muted-foreground hover:text-primary transition-colors duration-300">
+              sêrvices
             </a>
             <a href="/about" className="block text-minimal text-muted-foreground hover:text-primary transition-colors duration-300">
               ABOUT
